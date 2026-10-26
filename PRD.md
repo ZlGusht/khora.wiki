@@ -13,14 +13,15 @@
 The traditional software approach of scoped, top-down system architecting is suffocating the emerging capabilities computation. Fundamental gaps like data discrepancies, stale control and interaction schemes, or fragile autonomous systems are being treated as symptoms instead of having their root cause addressed. 
 
 **Proposed Solution:**
-khora unlocks computation by treating everything as its resource - data. It defines building blocks that guarantee scaling is a positive compounding, not a negative consequence to handle. It is a system that aims to store and manipulate meaning at its core. It does not solve the above problems, it simply does not cause them in the first place.
+khora works by treating everything as the resource for computation - data. It grows out instead of being built, guaranteeing scaling as a positive compounding, not a negative consequence to handle. It is a system that aims to store and manipulate meaning at its core. It does not solve the above problems, it simply does not cause them in the first place.
 
 **Success Metrics:**  
-- [Key metric 1 with target: e.g., "Increase user retention by 15%"]
-- [Key metric 2 with target]
-- [Key metric 3 with target]
+- Sustainable, intuitive and seamless experience at scale
+- Interoperability without coupling at minimal integration costs
+- Emergent functionalities and features
+- Scalable autonomous execution
 
-**Launch Target:** [Quarter/Date]
+**Launch Target:** Q4 of 26'
 
 ---
 
