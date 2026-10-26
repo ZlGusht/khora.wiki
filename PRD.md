@@ -10,18 +10,11 @@
 **Product Name:** khora
 
 **Problem Statement:**
-- data disc (disparate programs/models for different things, meaningless patch integrations, no meaningful multi-scaleness, dead data/processes, no way to centrally control, hard to run processes on data, model duplication and non-interoperability, heterogenity)
-- agents (memories, instructions, structure, provenance, context)
-- stale interaction schemes, legacy systems and developments
-- enabling instead of solving, too constraining and not allowing for emergence
-- compute is hard to channel fully
+The traditional software approach of scoped, top-down system architecting is suffocating the emerging capabilities computation. Fundamental gaps like data discrepancies, stale control and interaction schemes, or fragile autonomous systems are being treated as symptoms instead of having their root cause addressed. 
 
-Different systems use different formats of data and this creates a barrier that requires additional integration layers in order for interoperability to be achieved. On top of that different data domains have different structures, which is another hurdle. 
+**Proposed Solution:**
+Instead of going out of the functionalities that a system must posses, khora aims to model the things that are subject to it and allows for functionalities to be applied to these things. It defines building blocks that guarantee that scaling is seen as positive compounding, not as a negative consequence to handle. It is a system that aims to store and manipulate meaning at its core. It does not solve the above problems, it does not cause them in the first place.
 
-**Proposed Solution:**  
-[In 2-3 sentences, describe your solution approach and why it's the right one.]
-- building blocks
-- models
 **Success Metrics:**  
 - [Key metric 1 with target: e.g., "Increase user retention by 15%"]
 - [Key metric 2 with target]
