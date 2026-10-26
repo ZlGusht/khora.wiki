@@ -28,9 +28,9 @@ khora works by treating everything as the resource for computation - data. It gr
 ## Background & Context
 
 ### Why Now?
-[Explain the market timing, competitive landscape, or internal factors that make this the right time to build this product/feature]
+This project has been in the making for some time but now it has real user and usage-specific backing that makes it extremely useful to have. 
 
-### User Research & Insights
+### User Research & Insights #TODO
 - **Research Methods:** [Interviews, surveys, usage data, etc.]
 - **Key Findings:**
   - [Finding 1]
@@ -49,14 +49,14 @@ khora works by treating everything as the resource for computation - data. It gr
 ## Goals & Success Criteria
 
 ### Business Goals
-1. [Primary business objective - e.g., "Increase MRR by $50K in Q1"]
-2. [Secondary business objective]
-3. [Tertiary business objective]
+1. Incorporate project into other businesses
+2. Establish a product market fit
 
 ### User Goals
-1. [What users should be able to accomplish]
-2. [How their experience improves]
-3. [What friction we're removing]
+1. Easily and intuitively build and interact with khoras.
+2. Model and manipulate personal and organizational domains through khoras.
+3. Be able to interoperate disparate domains.
+4. Enable and enhance processes through computation.
 
 ### Success Metrics (Detailed)
 
@@ -67,8 +67,8 @@ khora works by treating everything as the resource for computation - data. It gr
 | [Metric 3] | [Current value] | [Goal value] | [When] | [How you'll measure] |
 
 ### Non-Goals (Out of Scope)
-- [Explicitly state what this product/feature will NOT do]
-- [Helps prevent scope creep and manage expectations]
+- Does not handle domain systems, those are content and are subject to other work.
+- Does not integrate LLMs as part of its core, those are consumers of the system, despite the possibility of the system containing them
 
 ---
 
