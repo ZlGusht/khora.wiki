@@ -9,10 +9,13 @@
 
 **Product Name:** khora
 
-**Problem Statement:**  
-- data disc (disparate programs/models for different things, meaningless patch integrations, no meaningful multi-scaleness, dead data/processes, no way to centrally control)
+**Problem Statement:**
+- data disc (disparate programs/models for different things, meaningless patch integrations, no meaningful multi-scaleness, dead data/processes, no way to centrally control, hard to run processes on data, model duplication and non-interoperability, heterogenity)
 - agents (memories, instructions, structure, provenance, context)
-- stale interaction schemes
+- stale interaction schemes, legacy systems and developments
+- enabling instead of solving, too constraining and not allowing for emergence
+- compute is hard to channel fully
+
 Different systems use different formats of data and this creates a barrier that requires additional integration layers in order for interoperability to be achieved. On top of that different data domains have different structures, which is another hurdle. 
 
 **Proposed Solution:**  
