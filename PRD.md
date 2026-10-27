@@ -10,10 +10,10 @@
 **Product Name:** khora
 
 **Problem Statement:**
-The traditional software approach of scoped, top-down system architecting is suffocating the emerging capabilities computation. Fundamental gaps like data discrepancies, stale control and interaction schemes, or fragile autonomous systems are being treated as symptoms instead of having their root cause addressed. 
+The traditional software approach of scoped, top-down brittle system architecting is suffocating the emerging capabilities computation. Fundamental gaps like data discrepancies, stale control and interaction schemes, or fragile autonomous systems are being treated as symptoms instead of having their root cause addressed. 
 
 **Proposed Solution:**
-khora works by treating everything as the resource for computation - data. It grows out instead of being built, guaranteeing scaling as a positive compounding, not a negative consequence to handle. It is a system that aims to store and manipulate meaning at its core. It does not solve the above problems, it simply does not cause them in the first place.
+khora works by treating everything as the resource for computation - data. It grows out instead of being built, guaranteeing flexibility for dynamic times and sees scaling as a positive compounding, not a negative consequence to handle. It is a system that aims to store and manipulate meaning at its core. It does not solve the above problems, it simply does not cause them in the first place.
 
 **Success Metrics:**  
 - Sustainable, intuitive and seamless experience at scale
