@@ -134,20 +134,46 @@ This project has been in the making for some time but now it has real user and u
 ### Functional Requirements
 
 #### Must Have (P0) - MVP
-1. **Interoperability**
-   - **Description:** Data is scoped and compartmentalized, but interoperability is always available.
-   - **User Story:** As a user, I want to have clarity of and access to all my information in any application or system I use so that I can integrate my operations together and enable freedom of development.
+1. **Scoping**
+   - **Description:** Data is discoverable and navigable.
+   - **User Story:** As a user, I want to have clarity and observability of my khora so that I can manage and operate the data inside it.
    - **Acceptance Criteria:**
-     - [ ] [Specific, testable criterion]
-     - [ ] [Specific, testable criterion]
-     - [ ] [Specific, testable criterion]
+     - [ ] Data is structurable and/or structured 
+     - [ ] Data is scoped
+     - [ ] Scopes can be created and are maintained as visible and explainable
 
-2. **[Feature Name]**
-   - [Same structure as above]
+2. **Interoperability**
+   - **Description:** Data interoperability is always available without being limited by scoping.
+   - **User Story:** As a user, I want to have access to all information from my khora in any application or system I use so that I can make use not only of the complete data, but of its meaning and relationships as well.
+   - **Acceptance Criteria:**
+     - [ ] Data is available for use across systems
+     - [ ] Data is flexible despite being scoped
+
+3. **Interaction**
+   - **Description:** Intuitive interaction with systems and visualization of meaning.
+   - **User Story:** As a user, I want to intuitively interact with my khora without the need to understand and manipulate entities in order to establish a feeling of khora as solid.
+   - **Acceptance Criteria:**
+     - [ ] I can create, modify, and view data in my khora.
+     - [ ] I am not forced to interact with pure entities, but can do that through representations.
+     - [ ] Interactions are not based around entities, but around the user and their experience.
+
+4. **Provenance**
+   - **Description:** Traceability and replicability of actions
+   - **User Story:** As a user, I want to see how things have come to be so that I can make decisions based on that.
+   - **Acceptance Criteria:**
+     - [ ] Any action is saved in an interactive log.
+     - [ ] It is visible who has done what.
+
+5. **Module accommodation**
+   - **Description:** Data interoperability is always available without being limited by scoping.
+   - **User Story:** As a user, I want to have access to all information from my khora in any application or system I use so that I can make use not only of the complete data, but of its meaning and relationships as well.
+   - **Acceptance Criteria:**
+     - [ ] data is available for use across systems
+     - [ ] data is well scoped despite flexibility
+
 
 #### Should Have (P1) - Post-Launch
-1. **[Feature Name]**
-   - [Same structure as above]
+1. **Collaboration**
 
 #### Nice to Have (P2) - Future Consideration
 1. **[Feature Name]**
