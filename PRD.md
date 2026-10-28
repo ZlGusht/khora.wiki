@@ -164,14 +164,6 @@ This project has been in the making for some time but now it has real user and u
      - [ ] Any action is saved in an interactive log.
      - [ ] It is visible who has done what.
 
-5. **Module accommodation**
-   - **Description:** Data interoperability is always available without being limited by scoping.
-   - **User Story:** As a user, I want to have access to all information from my khora in any application or system I use so that I can make use not only of the complete data, but of its meaning and relationships as well.
-   - **Acceptance Criteria:**
-     - [ ] data is available for use across systems
-     - [ ] data is well scoped despite flexibility
-
-
 #### Should Have (P1) - Post-Launch
 1. **Collaboration**
 
