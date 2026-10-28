@@ -62,9 +62,7 @@ This project has been in the making for some time but now it has real user and u
 
 | Metric | Baseline | Target | Timeframe | Measurement Method |
 |--------|----------|--------|-----------|-------------------|
-| [Metric 1] | [Current value] | [Goal value] | [When] | [How you'll measure] |
-| [Metric 2] | [Current value] | [Goal value] | [When] | [How you'll measure] |
-| [Metric 3] | [Current value] | [Goal value] | [When] | [How you'll measure] |
+| [Metric 1] | [Current value] | [Goal value] | [When] | [How you'll measure] | 
 
 ### Non-Goals (Out of Scope)
 - Does not handle domain systems, those are content and are subject to other work.
@@ -74,18 +72,38 @@ This project has been in the making for some time but now it has real user and u
 
 ## User Personas & Use Cases
 
-### Primary Persona: [Persona Name]
-- **Role:** [Job title/description]
-- **Goals:** [What they're trying to achieve]
-- **Pain Points:** [Current frustrations]
-- **Technical Proficiency:** [Beginner/Intermediate/Advanced]
-- **Context:** [When/where they'll use this product]
-
-### Secondary Persona: [Persona Name]
-[Same structure as above]
+### Primary Persona: John Doe
+- **Role:** Knowledge worker
+- **Goals:** Organize and execute their work
+- **Pain Points:** They have to hop between different applications and have to transfer information between those. The less applications they use, the less flexible and functional those are.
+- **Technical Proficiency:** Intermediate
+- **Context:** Working with digital information personally and in an organization like information and work management, research, modeling (explaining) or run computational systems (autonomous systems, numerical analyses, simulations).
 
 ### Key Use Cases
 
+#### Use Case 1: Running autonomous systems
+**Actor:** John Doe
+**Preconditions:** They have set up and mapped a domain in the respective khora
+**Flow:**
+1. User interacts with the system to define the task that must be achieved.
+2. System dispatches autonomous agents with internal and external access.
+3. User can observe the process or get alerted when desired.
+4. System tracks and saves work done, as well as update the khora accordingly.
+
+**Expected Outcome:** Agents are correctly steered, fully aware, and effective, their work is well coordinated, efficient, visible, and traceable.
+**Edge Cases:** Agents don't get the correct context or miss relevant parts; task is not well understood or poorly defined.
+
+#### Use Case 2: 
+**Actor:** Organization
+**Preconditions:** Domain module installed. (Optional) Previous usage to populate relevant data.
+**Flow:**
+1. (Optional) User interacts with the system to observe the state. 
+2. User does some work in or outside the system in the domain.
+3. System analyzes and saves their work, either from a user's input or autonomously. The information is now available to the entirety of the system.
+4. User can manage this information with or without the help of autonomous systems.
+
+**Expected Outcome:** [What success looks like]  
+**Edge Cases:** [What could go wrong, alternative paths]
 #### Use Case 1: [Title]
 **Actor:** [Which persona]  
 **Preconditions:** [What must be true before this scenario]  
@@ -97,10 +115,6 @@ This project has been in the making for some time but now it has real user and u
 
 **Expected Outcome:** [What success looks like]  
 **Edge Cases:** [What could go wrong, alternative paths]
-
-#### Use Case 2: [Title]
-[Same structure as above]
-
 ---
 
 ## Product Requirements
