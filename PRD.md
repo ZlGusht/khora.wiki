@@ -86,36 +86,48 @@ This project has been in the making for some time but now it has real user and u
 **Preconditions:** They have set up and mapped a domain in the respective khora
 **Flow:**
 1. User interacts with the system to define the task that must be achieved.
-2. System dispatches autonomous agents with internal and external access.
-3. User can observe the process or get alerted when desired.
-4. System tracks and saves work done, as well as update the khora accordingly.
+2. khora dispatches autonomous agents with internal and external access.
+3. User observes the process or gets alerted when desired.
+4. khora tracks and saves work done, as well as update the khora accordingly.
 
 **Expected Outcome:** Agents are correctly steered, fully aware, and effective, their work is well coordinated, efficient, visible, and traceable.
 **Edge Cases:** Agents don't get the correct context or miss relevant parts; task is not well understood or poorly defined.
 
-#### Use Case 2: 
-**Actor:** Organization
+#### Use Case 2: Organization
+**Actor:** John Doe and co
 **Preconditions:** Domain module installed. (Optional) Previous usage to populate relevant data.
 **Flow:**
 1. (Optional) User interacts with the system to observe the state. 
-2. User does some work in or outside the system in the domain.
-3. System analyzes and saves their work, either from a user's input or autonomously. The information is now available to the entirety of the system.
-4. User can manage this information with or without the help of autonomous systems.
+2. User does some work in or outside the khora in the domain.
+3. khora analyzes and saves their work, either from a user's input or autonomously. The information is now available to the entirety of the khora.
+4. User navigate and manage this information with or without the help of autonomous systems.
 
-**Expected Outcome:** [What success looks like]  
-**Edge Cases:** [What could go wrong, alternative paths]
-#### Use Case 1: [Title]
-**Actor:** [Which persona]  
-**Preconditions:** [What must be true before this scenario]  
+**Expected Outcome:** Information is properly stored and corresponds to the intended shape. 
+**Edge Cases:** Data duplication in multiple shapes, undiscoverable data. Data is dead/not up to date. Data interaction is hard.
+
+#### Use Case 3: Modeling
+**Actor:** John Doe
+**Preconditions:** (Optional) Domain model installed.
 **Flow:**
-1. User [action]
-2. System [response]
-3. User [next action]
-4. System [response]
+1. User creates ontology if absent. They optionally explore and decide what they are going to model.
+2. khora maps data to ontologies, once and/or on push and/or pull.
+3. User interacts with, manipulates or manages models.
+4. khora uses models to run processes and generate.
 
-**Expected Outcome:** [What success looks like]  
-**Edge Cases:** [What could go wrong, alternative paths]
----
+**Expected Outcome:** Models are easy to create, manage and access from systems. 
+**Edge Cases:** Model does not get populated properly or gets outdated. Data is mapped wrong to ontologies. Models are hard to work with.
+
+#### Use Case 4: System development and operation
+**Actor:** John Doe
+**Preconditions:** Model available.
+**Flow:** 
+1. User describes system based on model and develops it.
+2. khora allows delegation to autonomous systems.
+3. User interacts with and/or operates the system.
+
+**Expected Outcome:** System is modeled, developed and operated inside the khora.
+**Edge Cases:** System is not discoverable or not scoped correctly. System has side effects
+--- 
 
 ## Product Requirements
 
