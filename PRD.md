@@ -134,9 +134,9 @@ This project has been in the making for some time but now it has real user and u
 ### Functional Requirements
 
 #### Must Have (P0) - MVP
-1. **[Feature Name]**
-   - **Description:** [What it does]
-   - **User Story:** As a [persona], I want to [action] so that [benefit]
+1. **Interoperability**
+   - **Description:** Data is scoped and compartmentalized, but interoperability is always available.
+   - **User Story:** As a user, I want to have clarity of and access to all my information in any application or system I use so that I can integrate my operations together and enable freedom of development.
    - **Acceptance Criteria:**
      - [ ] [Specific, testable criterion]
      - [ ] [Specific, testable criterion]
