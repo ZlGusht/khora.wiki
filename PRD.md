@@ -151,11 +151,12 @@ This project has been in the making for some time but now it has real user and u
 
 3. **Interaction**
    - **Description:** Intuitive interaction with systems and visualization of meaning.
-   - **User Story:** As a user, I want to intuitively interact with my khora without the need to understand and manipulate entities in order to establish a feeling of khora as solid.
+   - **User Story:** As a user, I want to intuitively interact with my khora without the need to understand and manipulate entities in order to establish a feeling of khora as solid. I should be able to quickly and easily get an idea of what is going on in the khora at any time.
    - **Acceptance Criteria:**
      - [ ] I can create, modify, and view data in my khora.
      - [ ] I am not forced to interact with pure entities, but can do that through representations.
      - [ ] Interactions are not based around entities, but around the user and their experience.
+     - [ ] Data is alive, so it feels like I'm interacting with the real world and not an old snapshot of it.
 
 4. **Provenance**
    - **Description:** Traceability and replicability of actions
@@ -166,6 +167,8 @@ This project has been in the making for some time but now it has real user and u
 
 #### Should Have (P1) - Post-Launch
 1. **Collaboration**
+1. **Applications**
+1. **Metamodeling**
 
 #### Nice to Have (P2) - Future Consideration
 1. **[Feature Name]**
@@ -187,20 +190,9 @@ This project has been in the making for some time but now it has real user and u
 #### Scalability
 - [Expected growth: e.g., "Scale to 100K users in 6 months"]
 - [Infrastructure considerations]
-
-#### Accessibility
-- [WCAG compliance level: A, AA, or AAA]
-- [Keyboard navigation requirements]
-- [Screen reader support]
-
-#### Browser/Platform Support
-- [Supported browsers and versions]
-- [Mobile platform requirements: iOS, Android]
-- [Responsive design breakpoints]
-
 ---
 
-## User Experience & Design
+## User Experience & Design #TODO
 
 ### User Flow Diagram
 [Link to or embed user flow diagram - Figma, Miro, etc.]
@@ -221,7 +213,7 @@ This project has been in the making for some time but now it has real user and u
 
 ---
 
-## Technical Specifications
+## Technical Specifications #TODO
 
 ### System Architecture
 [High-level architecture overview - link to detailed technical design doc if available]
@@ -252,33 +244,6 @@ This project has been in the making for some time but now it has real user and u
 |------------|---------|------------|---------|
 | `[event_name]` | [When it fires] | [Data captured] | [Why we track it] |
 | `[event_name]` | [When it fires] | [Data captured] | [Why we track it] |
-
----
-
-## Go-to-Market Strategy
-
-### Launch Plan
-- **Beta/Alpha Testing:** [Timeline, participant criteria, feedback loop]
-- **Phased Rollout:** [If applicable - % of users per phase]
-- **Launch Date:** [Target date]
-- **Launch Channels:** [How we'll announce: email, blog, in-app, PR, etc.]
-
-### Marketing & Positioning
-- **Value Proposition:** [One sentence describing the value]
-- **Key Messages:** 
-  - [Message for user segment 1]
-  - [Message for user segment 2]
-- **Marketing Channels:** [Paid ads, content, partnerships, etc.]
-
-### Sales Enablement (if B2B)
-- **Sales Materials:** [Decks, one-pagers, demo scripts]
-- **Pricing/Packaging:** [How this fits into pricing tiers]
-- **Training Required:** [What sales team needs to know]
-
-### Support & Documentation
-- **User Documentation:** [Help articles, tutorials, videos]
-- **Support Team Training:** [Timeline, materials needed]
-- **FAQ:** [Common questions and answers]
 
 ---
 
@@ -329,24 +294,6 @@ This project has been in the making for some time but now it has real user and u
 - **[Milestone 1]:** [Date] - [Description]
 - **[Milestone 2]:** [Date] - [Description]
 - **[Milestone 3]:** [Date] - [Description]
-
----
-
-## Resources & Team
-
-### Core Team
-- **Product Manager:** [Name]
-- **Engineering Lead:** [Name]
-- **Design Lead:** [Name]
-- **QA Lead:** [Name]
-- **Marketing Lead:** [Name]
-
-### Budget (if applicable)
-- **Development:** [Cost/Resource estimate]
-- **Design:** [Cost/Resource estimate]
-- **Marketing:** [Cost/Resource estimate]
-- **Third-party Services:** [Costs]
-- **Total:** [Total budget]
 
 ---
 
