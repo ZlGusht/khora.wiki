@@ -143,7 +143,7 @@ This project has been in the making for some time but now it has real user and u
      - [ ] Scopes can be created and are maintained as visible and explainable
 
 2. **Interoperability**
-   - **Description:** Data interoperability is always available without being limited by scoping.
+   - **Description:** Data interoperability is always available without being limited by scoping within a single khora.
    - **User Story:** As a user, I want to have access to all information from my khora in any application or system I use so that I can make use not only of the complete data, but of its meaning and relationships as well.
    - **Acceptance Criteria:**
      - [ ] Data is available for use across systems
@@ -166,30 +166,42 @@ This project has been in the making for some time but now it has real user and u
      - [ ] It is visible who has done what.
 
 #### Should Have (P1) - Post-Launch
-1. **Collaboration**
-1. **Applications**
-1. **Metamodeling**
+1. **Collaboration and interoperability**
+   - **Description:** khoras of different context should be able to work together as a single khora. Multiple principals should be able to collaborate within and between khoras.
+   - **User Story:** As a user, I want to be able to work with different khoras available seamlessly so that the benefits can compound.
+   - **Acceptance Criteria:**
+     - [ ] My khora and I can interact with different khoras without losing its shape. I can't tell that there are multiple khoras underneath.
+     - [ ] All functionalities of my khora are available on the summed khora.
+2. **Self-containment**
+   - **Description:** khora's logic is itself data in the khora, the model is not separate from the modeled.
+   - **User Story:** As a user, I want to develop and extend systems in the language of khora so that those are minimal and conform with the general shape.
+   - **Acceptance Criteria:**
+     - [ ] A minimal firmware is available to boot up the khora from data.
+     - [ ] Any logic outside this firmware is modeled data.
 
 #### Nice to Have (P2) - Future Consideration
-1. **[Feature Name]**
-   - [Same structure as above]
+1. **Physical world khoras**
+   - **Description:** khora is in the digital world, but its capabilities extend naturally to the physical world.
+   - **User Story:** As a user, I want to use and interact with the khora in the physical realm, so that its benefits are transferred to the physical world as well.
+   - **Acceptance Criteria:**
+     - [ ] My khoras include physical objects and attributes.
+     - [ ] I can functionalities from the physical and digital khoras interchangeably.
+
 
 ### Non-Functional Requirements
 
 #### Performance
-- [Load time requirements: e.g., "Page load < 2 seconds"]
-- [Response time: e.g., "API response < 500ms"]
-- [Concurrent users: e.g., "Support 10K concurrent users"]
+- Usable and improve
 
-#### Security & Privacy
+#### Security & Privacy #TODO
 - [Authentication requirements]
 - [Data encryption standards]
 - [Compliance requirements: GDPR, CCPA, etc.]
 - [User data handling policies]
 
 #### Scalability
-- [Expected growth: e.g., "Scale to 100K users in 6 months"]
-- [Infrastructure considerations]
+- Entities within a single khora will vary, with possible trillions or quadrillions of entities, if those include big data for example.
+- Any agent entity might have its own dedicated khora, which includes and is not limited to: humans, institutions and organizations, and agents. Interoperability means that thousands of khoras might be work together.
 ---
 
 ## User Experience & Design #TODO
@@ -249,7 +261,7 @@ This project has been in the making for some time but now it has real user and u
 
 ## Dependencies & Risks
 
-### Dependencies
+### Dependencies #TODO
 | Dependency | Owner | Status | Impact if Delayed | Mitigation |
 |------------|-------|--------|-------------------|------------|
 | [Dependency 1] | [Team/Person] | [On Track/At Risk/Blocked] | [Impact] | [Plan B] |
@@ -258,15 +270,23 @@ This project has been in the making for some time but now it has real user and u
 ### Risks & Mitigation
 
 #### High Risk
-1. **[Risk Description]**
-   - **Probability:** [High/Medium/Low]
-   - **Impact:** [High/Medium/Low]
-   - **Mitigation:** [How we'll address this]
+1. **Performance**
+   - **Probability:** High
+   - **Impact:** Medium
+   - **Mitigation:** Caching, neural methods, indexing
+   - **Owner:** [Who's responsible]
+1. **Volume**
+   - **Probability:** High
+   - **Impact:** Low
+   - **Mitigation:** Tiered storage, neural methods
    - **Owner:** [Who's responsible]
 
 #### Medium Risk
-1. **[Risk Description]**
-   - [Same structure as above]
+1. **Systems might become intractable** 
+   - **Probability:** Medium
+   - **Impact:** High
+   - **Mitigation:** Bottom-up approaches, heuristics
+   - **Owner:** [Who's responsible]
 
 ### Open Questions
 - [ ] [Question 1 that needs resolution before development]
