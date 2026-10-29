@@ -165,6 +165,19 @@ This project has been in the making for some time but now it has real user and u
      - [ ] Any action is saved in an interactive log.
      - [ ] It is visible who has done what.
 
+5. **Computations**
+   - **Description:** Data is available externally for computational runs.
+   - **User Story:** As a user, I want to functional access to entities so that I can run my own computational procedures.
+   - **Acceptance Criteria:**
+     - [ ] Data is exosed functionally.
+
+6. **Modeling**
+   - **Description:** Fundamental structural ontologies.
+   - **User Story:** As a user, I want to have building blocks so that I can build and model.
+   - **Acceptance Criteria:**
+     - [ ] Structural ontology kernel is available and complete.
+
+
 #### Should Have (P1) - Post-Launch
 1. **Collaboration and interoperability**
    - **Description:** khoras of different context should be able to work together as a single khora. Multiple principals should be able to collaborate within and between khoras.
@@ -173,7 +186,7 @@ This project has been in the making for some time but now it has real user and u
      - [ ] My khora and I can interact with different khoras without losing its shape. I can't tell that there are multiple khoras underneath.
      - [ ] All functionalities of my khora are available on the summed khora.
 2. **Self-containment**
-   - **Description:** khora's logic is itself data in the khora, the model is not separate from the modeled.
+   - **Description:** khora is itself data in the khora, the model is not separate from the modeled.
    - **User Story:** As a user, I want to develop and extend systems in the language of khora so that those are minimal and conform with the general shape.
    - **Acceptance Criteria:**
      - [ ] A minimal firmware is available to boot up the khora from data.
@@ -273,12 +286,12 @@ This project has been in the making for some time but now it has real user and u
 1. **Performance**
    - **Probability:** High
    - **Impact:** Medium
-   - **Mitigation:** Caching, neural methods, indexing
+   - **Mitigation:** Caching, weighting methods, indexing
    - **Owner:** [Who's responsible]
 1. **Volume**
    - **Probability:** High
    - **Impact:** Low
-   - **Mitigation:** Tiered storage, neural methods
+   - **Mitigation:** Tiered storage, weighting methods
    - **Owner:** [Who's responsible]
 
 #### Medium Risk
@@ -289,13 +302,12 @@ This project has been in the making for some time but now it has real user and u
    - **Owner:** [Who's responsible]
 
 ### Open Questions
-- [ ] [Question 1 that needs resolution before development]
-- [ ] [Question 2]
-- [ ] [Question 3]
+- [ ] Can cross database queries work efficiently?
+- [ ] What top down regularities ontologies have can be exploited and how? Can those inform data design?
 
 ---
 
-## Timeline & Milestones
+## Timeline & Milestones #TODO
 
 ### Development Phases
 
@@ -320,18 +332,17 @@ This project has been in the making for some time but now it has real user and u
 ## Post-Launch Plan
 
 ### Success Criteria Check-in Schedule
-- **Week 1:** [Metrics to review]
-- **Week 4:** [Metrics to review]
-- **Week 12:** [Metrics to review]
+- **Week 1:** Usability, domain usability, domain count, cross-domain value
+- **Week 4:** Work done in vs outside
+- **Week 12:** Scaling performance
 
 ### Iteration Plan
-- **Feedback Collection:** [Methods and frequency]
-- **Update Cadence:** [How often we'll ship improvements]
-- **Sunset Plan:** [If applicable - when and how we might deprecate]
+- **Feedback Collection:** LOOPs
+- **Update Cadence:** On demand
 
 ### Learning Goals
-- [What we want to learn from this launch]
-- [How we'll capture and share learnings]
+- Validate scalability and interoperability assumptions
+- Data in the system
 
 ---
 
