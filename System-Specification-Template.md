@@ -1,7 +1,5 @@
 # System Specification Template
 
-Oct 31, 2026 · @Simeon
-
 ## 1. Overview
 
 - **System name:** \[name\]
