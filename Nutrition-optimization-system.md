@@ -29,19 +29,9 @@ Each requirement is atomic, testable, and traceable to a stakeholder need.
 
 - **Components:** Store tracker, activity tracker, meal accessor, meal processor
 - **Interactions:** Activity tracker tells meal processor what is the demand, it processor uses accessor to draft potential plans and upon confirmation creates the optimized grocery plan with the store tracker
-- **Data:** \[key entities, where they live, who owns them\]
-- **Behavior:** \[main states, modes, or flows, including failure handling\]
+- **Data:** Store, Product, Activity, Recipe, Meal
 
 ## 5. Constraints, assumptions and risks
 
-- **Constraints:** \[budget, time, technology, regulation, physical limits\]
-- **Assumptions:** \[what is taken as true but not guaranteed\]
-- **Risks:** \[what could fail, its impact, and the mitigation\]
-
-## 6. Verification
-
-&#91;How the system is shown to meet each requirement: tests, reviews, simulations, acceptance criteria.\]
-
-## 7. Open questions
-
-- [ ] &#91;Unresolved decision, with owner and date\]
+- **Constraints:** Potential physical activity tracking must be done from outside.
+- **Assumptions:** It is doable to collect and parse store product data
