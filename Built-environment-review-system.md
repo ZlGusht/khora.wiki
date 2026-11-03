@@ -123,6 +123,7 @@ flowchart LR
   - Operators will share network data under scoped access.
   - Source models carry, or can be given, a georeference.
 - **Risks:**
+
 | Risk | Impact | Mitigation |
 | --- | --- | --- |
 | Rule encoding errors cause false passes | High | Clause links, checkability classes, human sign-off, replay tests |
